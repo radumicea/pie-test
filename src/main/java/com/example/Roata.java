@@ -8,6 +8,6 @@ public class Roata {
     }
 
     public double calculeazaArie() {
-        return Math.PI * this.raza * this.raza;
+        return 3.14 * this.raza * this.raza;
     }
 }

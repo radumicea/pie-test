@@ -7,14 +7,15 @@ import org.junit.Test;
 /**
  * Unit test for simple App.
  */
-public class AppTest 
+public class TestRoata 
 {
     /**
      * Rigorous Test :-)
      */
     @Test
-    public void shouldAnswerWithTrue()
+    public void checkArea()
     {
-        assertTrue( true );
+        Roata r = new Roata(5);
+        assertTrue(r.calculeazaArie() == 78.5);
     }
 }
